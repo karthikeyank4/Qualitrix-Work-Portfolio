@@ -1,180 +1,86 @@
-# Qualitrix Technologies – Quality Engineering Portfolio
+# Qualitrix Technologies | Multi-Domain Quality Engineering & Automation Portfolio
 
-## Professional Overview
+![Role](https://img.shields.io/badge/Role-Senior%20Test%20Engineer%20%7C%20Test%20Lead-blue?style=for-the-badge)
+![Tenure](https://img.shields.io/badge/Tenure-Dec%202023%20%E2%80%93%20Feb%202025-555555?style=for-the-badge)
+![Domains](https://img.shields.io/badge/Domains-EV%20%7C%20SaaS%20%7C%20GovTech%20%7C%20E--Commerce-0A66C2?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-Java%20%7C%20Selenium%20%7C%20Rest%20Assured%20%7C%20NoGrunt-2EA44F?style=for-the-badge)
+![Award](https://img.shields.io/badge/Recognition-Best%20Performer%20Award-FF6F00?style=for-the-badge)
 
-**Organization:** Qualitrix Technologies  
-**Role:** Senior Test Engineer  
-**Tenure:** December 2023 – February 2025  
-**Location:** Bangalore  
-**Projects:** Emotorad, TagMango, Protean, TeeTime, FanFix, Quince  
-**Domains:** EV, SaaS, GovTech, Entertainment, E-Commerce
+> **Executive Summary:** **Senior Test Engineer & Test Lead** at **Qualitrix Technologies (Bangalore)**, delivering end-to-end Quality Engineering across **6 client products** spanning **EV, SaaS, GovTech, Entertainment, and E-Commerce**. Owned web, mobile, API, database, cloud, embedded/OTA, performance, and AI-assisted low-code automation—earning the **Best Performer Award** for ownership and release quality.
 
-Worked across multiple products and technology domains, delivering end-to-end Quality Engineering across web, mobile, backend, database, cloud, embedded systems, and automation.
+---
 
-My contributions covered functional testing, test automation, API testing, performance testing, database validation, cloud testing, mobile testing, embedded testing, defect management, and AI-assisted test automation.
+## Key Impact & Metrics at a Glance
 
-## Key Contributions
+| Metric | Outcome |
+| :--- | :--- |
+| **Test Cases Authored & Executed** | **2,000+ functional & non-functional** test cases across web, mobile, backend, and integrated systems |
+| **Automation Frameworks Built** | **Java + Selenium** frameworks from scratch achieving **~40% regression coverage** with parallel execution |
+| **API Automation & Validation** | **80+ endpoints** automated (Rest Assured) & **500+ API test cases** (Postman) |
+| **Defect Discovery & Quality** | **600+ defects** logged & tracked in Jira with an **85% pre-release defect resolution rate** |
+| **Sanity & Release Support** | **120+ sanity builds** validated across Development, Staging, and Production |
+| **AI-Assisted Automation** | Implemented low-code regression workflows using **NoGrunt** (AI-powered platform) |
+| **Recognition** | **Best Performer Award** for ownership, quality engineering, and project delivery |
 
-- Authored and executed **2,000+ functional and non-functional test cases** across web, mobile, backend, and integrated systems.
-- Designed and implemented **Java + Selenium automation frameworks from scratch**, achieving approximately **40% regression automation coverage**.
-- Implemented parallel test execution to improve regression testing efficiency.
-- Automated regression workflows using **NoGrunt**, an AI-powered low-code automation platform.
-- Developed and executed API automation using **Rest Assured (Java)** across **80+ endpoints**.
-- Designed **500+ API test cases using Postman** and performed comprehensive backend validation.
-- Performed database testing using **PostgreSQL and Cassandra**, validating data integrity and backend workflows.
-- Executed **load and stress testing using Apache JMeter**, analysing application performance under varying workloads.
-- Validated Android and iOS applications across **Development, Staging, and Production** environments.
-- Logged and tracked **600+ defects using Jira**, collaborating with development teams throughout the defect lifecycle.
-- Achieved an **85% pre-release defect resolution rate** through continuous validation and developer collaboration.
-- Validated **AWS S3 and EC2** components as part of cloud-based application testing.
-- Performed **OTA firmware validation** and hardware-software integration testing for EV products.
-- Mentored junior QA engineers and contributed to client communication, test planning, and release coordination.
+---
 
-## Project Contributions
+## Domain & Project Scope
 
-### Emotorad – EV Platform
+* **Domains:** Electric Vehicles (EV), SaaS, GovTech, Entertainment & Booking, E-Commerce & Logistics
+* **Location:** Bangalore, India
+* **Projects Delivered:**
+  1. **Emotorad (EV Platform) — QA / Quality Engineering:** Owned end-to-end testing across frontend, backend, Android/iOS, PostgreSQL/Cassandra, AWS (S3/EC2), and embedded OTA firmware. Executed **1,500+ regression test cases**, validated **120+ sanity builds**, designed **500+ Postman API test cases**, and ran **JMeter** load/stress tests.
+  2. **TagMango (SaaS Platform) — Automation & Functional Testing:** Built **Java + Selenium WebDriver** regression tests covering onboarding, feed, sales, earnings, transactions, funnel bridging, and automation modules; executed **607+ functional test cases**.
+  3. **TeeTime & FanFix (Entertainment & Booking) — Test Lead:** Prepared test plans, reviewed test cases, led a **2-member QA team**, managed regression and critical defect triage, and coordinated release readiness directly with clients.
+  4. **Protean (GovTech Platform) — Backend / API Testing:** Validated **10+ APIs**, executed **300+ backend test cases**, and identified **100+ critical defects** across API response and integration workflows.
+  5. **Quince (E-Commerce Platform) — Beta Testing & AI-Assisted Automation:** Conducted staging and production beta testing and implemented **NoGrunt** AI-powered low-code regression automation.
+  6. **Seller & Buyer Application (E-Commerce & Logistics):** Executed regression testing across critical workflows, identified high-priority customer-impacting defects, and validated fixes for release readiness.
 
-**Role:** QA / Quality Engineering
+---
 
-Owned end-to-end testing across frontend, backend, mobile, database, cloud, and embedded components of an EV ecosystem.
+## QA Strategy & Testing Methodologies
 
-**Key Contributions:**
+* **End-to-End & Cross-Platform Testing:** Functional, regression, integration, exploratory, and UI/UX validation across **web, Android, and iOS** (Dev, Staging, and Production environments).
+* **Automation Architecture:** Designed **Java + Selenium WebDriver** frameworks from scratch using **TestNG, Maven, and Cucumber** with **parallel execution** to cut regression turnaround time.
+* **AI-Powered Low-Code Automation:** Leveraged **NoGrunt** to accelerate regression workflow coverage alongside traditional code-based frameworks.
+* **API, Database & Performance Validation:** Combined **Rest Assured** and **Postman** for backend testing, validated relational and NoSQL data integrity in **PostgreSQL and Cassandra**, and ran **Apache JMeter** load and stress tests.
+* **Cloud & Embedded Systems Testing:** Validated **AWS S3 and EC2** integrations and executed **OTA firmware and hardware–software integration testing** across EV hardware boards.
 
-- Designed and executed **1,500+ regression test cases** across multiple product areas.
-- Validated **120+ sanity builds** to support stable releases.
-- Tested Android and iOS applications across Development, Staging, and Production environments.
-- Designed **500+ backend/API test cases using Postman**.
-- Performed API, database, cloud, and integration testing.
-- Validated PostgreSQL and Cassandra data using SQL and database tools.
-- Tested firmware functionality and **OTA updates** across different hardware boards.
-- Performed load and stress testing using Apache JMeter.
-- Validated AWS S3 and EC2 integrations.
-- Reported and tracked defects throughout the development and release lifecycle.
+---
 
-### TagMango – SaaS Platform
+## Technical Skill Set & Tooling
 
-**Role:** Automation & Functional Testing
+### Automation & Programming
+* **UI & Frameworks:** Java, Selenium WebDriver, TestNG, Maven, Cucumber
+* **AI Low-Code Automation:** NoGrunt, Generative AI, AI-Assisted Testing
 
-Contributed to functional and automation testing across major SaaS workflows.
+### API, Database & Performance
+* **API Testing:** Rest Assured (Java), Postman, API Automation
+* **Databases:** PostgreSQL, Cassandra, SQL, NoSQL Data Validation
+* **Performance:** Apache JMeter (Load Testing, Stress Testing, Performance Analysis)
 
-**Key Contributions:**
+### Cloud, Mobile & Embedded
+* **Cloud & Infrastructure:** AWS S3, AWS EC2, Cloud Testing
+* **Mobile & Embedded:** Android & iOS Testing, OTA Firmware Validation, Hardware–Software Integration
 
-- Developed and executed automated regression tests using **Java and Selenium WebDriver**.
-- Automated critical workflows across onboarding, feed, sales, earnings, transactions, funnel bridging, and automation modules.
-- Executed **607+ functional test cases**.
-- Performed exploratory testing and identified critical functional issues.
-- Integrated automation into regression validation activities.
+### Test Management & Delivery
+* **Tracking & Governance:** Jira, Agile/Scrum, Test Planning, Defect Lifecycle, Client Communication, Release Validation, Team Mentoring
 
-### TeeTime & FanFix – Entertainment and Booking Platforms
+---
 
-**Role:** Test Lead
+## Highlighted Achievements & Career Evolution
 
-- Prepared test plans and reviewed test cases.
-- Led testing activities for a **2-member QA team**.
-- Coordinated testing progress with clients through regular meetings.
-- Managed regression testing and critical defect identification.
-- Supported requirement clarification and release readiness.
+* **Best Performer Award:** Recognized for strong ownership, technical versatility, and high-impact project delivery across multiple client accounts.
+* **Team & Client Leadership:** Stepped up as **Test Lead** on TeeTime & FanFix (2-member QA team), mentored junior engineers, and managed client status updates and release coordination.
+* **85% Pre-Release Resolution Rate:** Partnered closely with developers across 600+ logged defects to drive fixes before production deployment.
+* **Career Evolution:** `Functional Testing → Automation Engineering → API Automation → Performance & Cloud Testing → Embedded Testing → AI-Assisted QA` — forming the foundation for my current work in **AI-driven Quality Engineering, Agentic AI, and MCP workflows**.
 
-### Protean – GovTech Platform
+---
 
-**Role:** Backend/API Testing
+## Portfolio & Confidentiality
 
-Focused on backend validation for a government technology platform.
+* **Open to:** QA Lead | QA Automation Lead | SDET | AI Testing & Quality Engineering Roles
+* **Confidentiality Note:** This portfolio summarizes professional responsibilities, methodologies, and metrics without exposing proprietary source code, credentials, internal systems, or restricted client assets.
 
-- Validated **10+ APIs**.
-- Designed and executed **300+ backend test cases**.
-- Identified and reported **100+ critical defects**.
-- Performed API response, validation, and integration testing.
-
-### Seller & Buyer Application – E-Commerce & Logistics
-
-- Executed regression testing across critical application workflows.
-- Identified high-priority issues affecting customer and end-user experience.
-- Validated fixes and supported release quality.
-
-### Quince – E-Commerce Platform
-
-**Role:** Beta Testing & AI-Assisted Automation
-
-- Performed beta testing across staging and production environments.
-- Identified and reported functional and usability issues.
-- Explored **AI-powered low-code automation using NoGrunt** to automate regression workflows.
-
-## Technical Stack
-
-### Test Automation
-
-Java, Selenium WebDriver, TestNG, Maven, Cucumber, NoGrunt
-
-### API Testing
-
-Postman, Rest Assured, API Automation
-
-### Functional Testing
-
-Functional Testing, Regression Testing, Integration Testing, End-to-End Testing, Exploratory Testing, Mobile Testing, UI/UX Validation
-
-### Performance Testing
-
-Apache JMeter, Load Testing, Stress Testing, Performance Analysis
-
-### Database Testing
-
-PostgreSQL, Cassandra, SQL, NoSQL Data Validation
-
-### Cloud & Infrastructure
-
-AWS S3, AWS EC2, Cloud Testing
-
-### Embedded Testing
-
-Firmware Testing, OTA Testing, Hardware–Software Integration Testing
-
-### AI & Modern QA
-
-Generative AI, AI-Assisted Testing, AI-Powered Automation, No-Code/Low-Code Automation
-
-### Collaboration & Delivery
-
-Jira, Agile, Scrum, Client Communication, Test Planning, Defect Management, Release Validation
-
-## Leadership & Professional Impact
-
-During my tenure at Qualitrix Technologies, I worked across multiple domains and technology stacks while taking ownership of critical QA activities.
-
-My responsibilities evolved beyond test execution into **automation engineering, API automation, performance testing, cloud validation, embedded testing, team mentoring, client communication, and AI-assisted quality engineering**.
-
-This experience strengthened my ability to work independently, adapt quickly to different technology environments, identify quality risks, and build practical testing solutions based on project requirements.
-
-## Career Evolution
-
-**Functional Testing → Automation Engineering → API Automation → Performance & Cloud Testing → Embedded Testing → AI-Assisted QA**
-
-This experience formed an important foundation for my current focus on **AI-driven Quality Engineering, Agentic AI, MCP, intelligent test automation, and modern QA workflows**.
-
-## Portfolio & Freelance Focus
-
-I am interested in building practical Quality Engineering solutions for organizations looking to improve their software quality, test automation, API validation, regression coverage, and AI-assisted testing capabilities.
-
-Areas of focus include:
-
-- Test Automation Framework Development
-- Python / Playwright Automation
-- Java / Selenium Automation
-- API Automation
-- Regression Automation
-- Performance Testing
-- Database Testing
-- AI-Assisted QA
-- AI-Powered Test Automation
-- Quality Engineering Consulting
-
-## Professional Achievement
-
-**Best Performer Award**
-
-Recognized for performance, ownership, and contribution to project delivery and quality initiatives.
-
-## Confidentiality
-
-This portfolio describes my professional responsibilities, technical contributions, and experience without exposing proprietary source code, confidential customer information, credentials, internal systems, or restricted project assets.
+---
+*Maintained by Karthikeyan K — QA Lead | QA Automation & AI Testing Engineer*
